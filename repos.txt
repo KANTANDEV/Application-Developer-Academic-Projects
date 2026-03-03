@@ -1,0 +1,16 @@
+# Liste des dépôts "réseaux de formation bac+3" (Application Developer) à cloner
+# Une URL par ligne (HTTPS ou SSH). Lignes vides et # ignorées.
+#
+# Exemples :
+# https://github.com/TON_USER/repo-1.git
+# git@github.com:TON_USER/repo-2.git
+#
+https://github.com/KANTANDEV/GameOn.git
+https://github.com/KANTANDEV/FishEye.git
+https://github.com/KANTANDEV/Les-Petits-Plats.git
+https://github.com/KANTANDEV/Billed.git
+https://github.com/KANTANDEV/Learn-Home.git
+https://github.com/KANTANDEV/Kasa.git
+https://github.com/KANTANDEV/SportSee.git
+https://github.com/KANTANDEV/Remede_Agency-Argent-Bank.git
+https://github.com/KANTANDEV/HRnet.git
